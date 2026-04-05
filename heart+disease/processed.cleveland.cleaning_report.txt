@@ -1,0 +1,29 @@
+Cleveland cleaning report
+Ulazni fajl: heart+disease/processed.cleveland.data
+Broj redova u originalu: 303
+Broj redova bez missing vrednosti: 297
+Broj redova u mode-imputed verziji: 303
+
+Missing vrednosti po kolonama:
+- age: 0
+- sex: 0
+- cp: 0
+- trestbps: 0
+- chol: 0
+- fbs: 0
+- restecg: 0
+- thalach: 0
+- exang: 0
+- oldpeak: 0
+- slope: 0
+- ca: 4
+- thal: 2
+- num: 0
+
+Mod vrednosti koriscene za imputaciju:
+- ca: 0.0 (zamenjeno: 4)
+- thal: 3.0 (zamenjeno: 2)
+
+Generisani fajlovi:
+- heart+disease/processed.cleveland.cleaned_drop_missing.csv
+- heart+disease/processed.cleveland.cleaned_mode.csv
